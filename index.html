@@ -1,73 +1,183 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f8efeb">
-  <meta name="description" content="Invitation au mariage coutumier de John & Valmy, le 6 décembre 2026 à 15h00.">
-  <title>John &amp; Valmy — Invitation</title>
+
+  <meta name="description" content="John et Valmy vous invitent à célébrer leur mariage coutumier le dimanche 6 décembre 2026 à 15h00.">
+
+  <title>John & Valmy | Invitation au mariage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="preload" as="image" href="invitation.webp">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <main class="page">
+
+    <!-- EN-TÊTE -->
     <header class="intro">
+      <div class="ornament">✧ ❀ ✧</div>
       <p class="eyebrow">Vous êtes cordialement invités</p>
       <h1>John <span>&amp;</span> Valmy</h1>
-      <p class="intro-text">Célébrons ensemble notre mariage coutumier</p>
+      <div class="gold-line"></div>
+      <p class="intro-text">
+        Célébrons ensemble notre mariage coutumier
+      </p>
     </header>
 
-    <section class="poster-section" aria-label="Affiche officielle de l’invitation">
-      <img class="poster" src="invitation.webp"
-           alt="Invitation au mariage coutumier de John et Valmy. Dimanche 6 décembre 2026 à 15h00, Salle Harmonie, numéro 2 avenue Kahenga, coin Biayi prolongé.">
+    <!-- AFFICHE OFFICIELLE -->
+    <section class="poster-section">
+      <img
+        class="poster"
+        src="invitation.webp"
+        alt="Invitation officielle au mariage de John et Valmy"
+        fetchpriority="high">
     </section>
 
-    <section class="poster-section" aria-label="Affiche officielle de l’invitation">
-      <img class="poster" src="image 1.png"
-           alt="Invitation au mariage coutumier de John et Valmy. Dimanche 6 décembre 2026 à 15h00, Salle Harmonie, numéro 2 avenue Kahenga, coin Biayi prolongé.">
-    </section>
-        <section class="countdown-card" aria-live="polite">
+    <!-- COMPTE À REBOURS -->
+    <section class="countdown-card">
       <p class="eyebrow">Le grand jour approche</p>
-      <div class="countdown" id="countdown">
-        <div><strong id="days">—</strong><span>Jours</span></div>
-        <div><strong id="hours">—</strong><span>Heures</span></div>
-        <div><strong id="minutes">—</strong><span>Minutes</span></div>
-        <div><strong id="seconds">—</strong><span>Secondes</span></div>
+      <h2>J- avant notre bonheur</h2>
+
+      <div class="countdown" id="countdown" aria-live="off">
+        <div class="time-unit">
+          <strong id="days">00</strong>
+          <span>Jours</span>
+        </div>
+
+        <div class="time-unit">
+          <strong id="hours">00</strong>
+          <span>Heures</span>
+        </div>
+
+        <div class="time-unit">
+          <strong id="minutes">00</strong>
+          <span>Minutes</span>
+        </div>
+
+        <div class="time-unit">
+          <strong id="seconds">00</strong>
+          <span>Secondes</span>
+        </div>
       </div>
-      <p class="countdown-note" id="countdown-note">Dimanche 6 décembre 2026 · 15h00</p>
-    </section>
-        </section>
-     <section class="poster-section" aria-label="Affiche officielle de l’invitation">
-      <img class="poster" src="image 2.png"
-           alt="Invitation au mariage coutumier de John et Valmy. Dimanche 6 décembre 2026 à 15h00, Salle Harmonie, numéro 2 avenue Kahenga, coin Biayi prolongé.">
+
+      <p class="countdown-note" id="countdown-note">
+        Dimanche 6 décembre 2026 · 15h00
+      </p>
     </section>
 
-    <section class="actions" aria-label="Actions de l’invitation">
-      <h2>Préparons ensemble ce beau moment</h2>
-      <p>Retrouvez le lieu de la cérémonie ou confirmez votre présence.</p>
-      <div class="buttons">
-        <a class="button button-primary" id="rsvp-link"
-           href="https://forms.google.com/" target="_blank" rel="noopener">
-          <span aria-hidden="true">✓</span> Confirmer ma présence
-        </a>
-        <a class="button button-secondary" id="maps-link"
-           href="https://www.google.com/maps/search/?api=1&amp;query=Salle+Harmonie%2C+2+avenue+Kahenga%2C+coin+Biayi+prolong%C3%A9%2C+Lubumbashi"
-           target="_blank" rel="noopener">
-          <span aria-hidden="true">⌖</span> Voir le lieu sur Google Maps
-        </a>
-        <a class="button button-whatsapp" id="whatsapp-link"
-           href="https://wa.me/" target="_blank" rel="noopener">
-          <span aria-hidden="true">☏</span> Contacter les mariés
-        </a>
-      </div>
-      <p class="setup-hint">Merci de confirmer votre présence et de partager notre bonheur.</p>
+    <!-- IMAGE 1 -->
+    <section class="photo-section">
+      <img
+        src="image%201.png"
+        alt="John et Valmy en tenue de cérémonie"
+        loading="lazy">
+    </section>
 
+    <!-- CONFIRMATION DE PRÉSENCE -->
+    <section class="rsvp-section" id="confirmation">
+      <div class="ornament">✧</div>
+      <p class="eyebrow">Votre présence nous honore</p>
+
+      <h2>Confirmer ma présence</h2>
+
+      <p>
+        Nous serions heureux de vous compter parmi nous
+        pour célébrer cette journée exceptionnelle.
+        Merci de nous confirmer votre participation.
+      </p>
+
+      <a
+        class="button button-primary"
+        href="https://forms.gle/JEkFDfMX8Kvaj1gJ6"
+        target="_blank"
+        rel="noopener">
+        <span aria-hidden="true">✓</span>
+        Confirmer ma présence
+      </a>
+
+      <p class="small-note">
+        Merci de partager notre bonheur !
+      </p>
+    </section>
+
+    <!-- IMAGE 2 -->
+    <section class="photo-section">
+      <img
+        src="image%202.png"
+        alt="John et Valmy dans un moment romantique"
+        loading="lazy">
+    </section>
+
+    <!-- LIEU DE LA CÉRÉMONIE -->
+    <section class="details-section">
+      <div class="ornament">✧ ❀ ✧</div>
+      <p class="eyebrow">Retrouvons-nous</p>
+      <h2>Le lieu de la cérémonie</h2>
+
+      <div class="details-card">
+        <span class="detail-icon">⌖</span>
+        <h3>Salle Harmonie</h3>
+        <p>
+          N° 2, avenue Kahenga,<br>
+          coin Biayi prolongé.
+        </p>
+        <p class="reference">
+          Référence : après le marché Double Poteau,
+          entre l'arrêt Dépôt et l'arrêt Brouette.
+        </p>
+      </div>
+
+      <a
+        class="button button-secondary"
+        href="https://www.google.com/maps/search/?api=1&query=Salle+Harmonie%2C+2+avenue+Kahenga%2C+coin+Biayi+prolong%C3%A9%2C+Lubumbashi"
+        target="_blank"
+        rel="noopener">
+        <span aria-hidden="true">⌖</span>
+        Voir le lieu sur Google Maps
+      </a>
+    </section>
+
+    <!-- CONTACT WHATSAPP -->
+    <section class="contact-section">
+      <p class="eyebrow">Nous restons à votre disposition</p>
+      <h2>Une question ?</h2>
+      <p>N'hésitez pas à contacter les mariés.</p>
+
+      <a
+        class="button button-whatsapp"
+        href="https://wa.me/243998935191"
+        target="_blank"
+        rel="noopener">
+        <span aria-hidden="true">☏</span>
+        Contacter les mariés sur WhatsApp
+      </a>
+    </section>
+
+    <!-- PIED DE PAGE -->
     <footer>
+      <div class="ornament">✧ ❀ ✧</div>
       <p>Avec joie et reconnaissance,</p>
-      <strong>John &amp; Valmy</strong>
-      <p class="footer-date">6 décembre 2026</p>
+      <h2>John <span>&amp;</span> Valmy</h2>
+      <p class="footer-date">Dimanche 6 décembre 2026</p>
+      <div class="gold-line"></div>
+      <p class="footer-message">
+        Merci de partager notre bonheur.<br>
+        Cordiale bienvenue !
+      </p>
     </footer>
+
   </main>
+
   <script src="script.js"></script>
+
 </body>
 </html>
