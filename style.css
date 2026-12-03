@@ -1,135 +1,548 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+/* =====================================
+   JOHN & VALMY - DESIGN PRINCIPAL
+===================================== */
 
 :root {
-  color-scheme: light;
-  --paper: #f8efeb;
-  --ink: #49301f;
-  --gold: #a98962;
-  --gold-dark: #80613f;
-  --white: #fffdfb;
-  --line: #e7d8ca;
+  --background: #f8efeb;
+  --white: #ffffff;
+  --cream: #f4e8df;
+  --gold: #b18a57;
+  --gold-dark: #8f6b3e;
+  --brown: #49301f;
+  --text: #584536;
+  --muted: #897665;
+  --border: #e8d9cc;
+  --shadow: 0 12px 35px rgba(76, 49, 31, 0.09);
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  margin: 0;
-  padding: 28px 16px 40px;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: "DM Sans", Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-x: hidden;
 }
-.page { width: min(100%, 760px); margin: 0 auto; }
-.intro { text-align: center; padding: 4px 12px 22px; }
+
+img {
+  max-width: 100%;
+}
+
+.page {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 25px 24px 0;
+}
+
+/* =====================================
+   EN-TÊTE
+===================================== */
+
+.intro {
+  text-align: center;
+  padding: 35px 15px 30px;
+}
+
+.ornament {
+  color: var(--gold);
+  font-size: 27px;
+  letter-spacing: 8px;
+  margin-bottom: 12px;
+}
+
 .eyebrow {
-  margin: 0 0 8px;
   color: var(--gold-dark);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
   text-transform: uppercase;
-  letter-spacing: .17em;
-  font-size: .72rem;
-  font-weight: 700;
 }
-h1 {
-  margin: 0;
-  color: var(--ink);
-  font: italic clamp(2.7rem, 8vw, 4.6rem)/1.08 "Playfair Display", Georgia, serif;
+
+.intro h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(45px, 8vw, 76px);
+  font-weight: 500;
+  font-style: italic;
+  color: var(--brown);
+  line-height: 1.2;
+  margin: 12px 0;
 }
-h1 span { color: var(--gold); }
-.intro-text { margin: 10px 0 0; color: #725b49; }
-.poster-section { width: 100%; }
-.poster {
+
+.intro h1 span,
+footer h2 span {
+  color: var(--gold);
+}
+
+.gold-line {
+  width: 90px;
+  height: 2px;
+  background: var(--gold);
+  margin: 20px auto;
+}
+
+.intro-text {
+  font-size: 14px;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+/* =====================================
+   AFFICHES ET PHOTOS
+===================================== */
+
+.poster-section,
+.photo-section {
+  width: 100%;
+  margin: 0 auto 25px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.poster-section img,
+.photo-section img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 5px;
-  box-shadow: 0 16px 42px rgba(75, 48, 31, .13);
+  object-fit: contain;
 }
+
+.photo-section {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+/* =====================================
+   COMPTE À REBOURS
+===================================== */
+
 .countdown-card {
-  margin: 28px 0 0;
-  padding: 26px 18px 20px;
   text-align: center;
-  background: rgba(255, 253, 251, .78);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-}
-.countdown {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
-  margin: 18px auto 12px;
-}
-.countdown div {
-  min-width: 0;
-  padding: 13px 5px 11px;
-  background: #f5e8e0;
-  border: 1px solid #ead8c8;
-  border-radius: 12px;
-}
-.countdown strong {
-  display: block;
-  color: var(--gold-dark);
-  font-size: clamp(1.5rem, 5vw, 2.25rem);
-  line-height: 1.1;
-  font-variant-numeric: tabular-nums;
-}
-.countdown span { display: block; margin-top: 6px; font-size: .72rem; }
-.countdown-note { margin: 0; color: #725b49; font-size: .9rem; }
-.actions {
-  margin: 24px 0 0;
-  padding: 28px 20px;
-  text-align: center;
+  padding: 40px 20px;
+  margin: 30px 0;
+  border-radius: 16px;
   background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 18px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
 }
-.actions h2 {
-  margin: 0;
-  font: 600 clamp(1.35rem, 4vw, 1.8rem)/1.25 "Playfair Display", Georgia, serif;
+
+.countdown-card h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(23px, 4vw, 32px);
+  color: var(--brown);
+  font-weight: 500;
+  margin: 10px 0 25px;
 }
-.actions > p { color: #725b49; line-height: 1.6; }
-.buttons {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-  width: min(100%, 440px);
-  margin: 22px auto 0;
-}
-.button {
+
+.countdown {
   display: flex;
-  min-height: 52px;
-  align-items: center;
   justify-content: center;
-  gap: 10px;
-  padding: 13px 18px;
-  border: 1px solid transparent;
-  border-radius: 999px;
+  align-items: stretch;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.time-unit {
+  flex: 1;
+  min-width: 85px;
+  max-width: 125px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 10px;
+}
+
+.time-unit strong {
+  display: block;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(28px, 5vw, 42px);
+  color: var(--gold-dark);
+  line-height: 1.2;
+}
+
+.time-unit span {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.countdown-note {
+  margin-top: 24px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* =====================================
+   CONFIRMATION DE PRÉSENCE
+===================================== */
+
+.rsvp-section {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 45px 25px;
+  margin: 30px 0;
   text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.rsvp-section h2,
+.details-section h2,
+.contact-section h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(26px, 5vw, 36px);
+  color: var(--brown);
+  font-weight: 500;
+  margin: 12px 0 15px;
+}
+
+.rsvp-section > p:not(.eyebrow):not(.small-note) {
+  max-width: 520px;
+  margin: 0 auto 25px;
+  color: var(--muted);
+}
+
+.small-note {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* =====================================
+   BOUTONS
+===================================== */
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 390px;
+  min-height: 54px;
+  padding: 14px 20px;
+  border-radius: 40px;
   text-decoration: none;
+  text-align: center;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 12px;
   font-weight: 700;
-  line-height: 1.3;
-  transition: transform .18s ease, box-shadow .18s ease;
+  letter-spacing: 0.7px;
+  transition: transform 0.25s ease,
+              background 0.25s ease,
+              box-shadow 0.25s ease;
 }
-.button:hover { transform: translateY(-2px); box-shadow: 0 7px 18px rgba(75,48,31,.12); }
-.button:focus-visible { outline: 3px solid #c79f6c; outline-offset: 3px; }
-.button-primary { background: var(--gold-dark); color: white; }
-.button-secondary { background: #f8eee8; color: var(--ink); border-color: #e6d4c4; }
-.button-whatsapp { background: #287d4b; color: white; }
-.setup-hint { margin: 16px 0 0 !important; font-size: .78rem; color: #897665 !important; }
-footer { padding: 28px 12px 0; text-align: center; color: #725b49; }
-footer p { margin: 4px 0; }
-footer strong { display: block; color: var(--gold-dark); font: italic 2rem "Playfair Display", Georgia, serif; }
-.footer-date { font-size: .85rem; }
-@media (min-width: 620px) {
-  body { padding-top: 38px; }
-  .buttons { grid-template-columns: 1fr 1fr; }
-  .button-primary { grid-column: 1 / -1; }
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(70, 45, 27, 0.15);
 }
-@media (max-width: 380px) {
-  body { padding: 12px 9px 28px; }
-  .countdown { gap: 6px; }
-  .countdown div { padding: 11px 2px; }
-  .countdown span { font-size: .65rem; }
-  .actions { padding: 24px 14px; }
+
+.button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
 }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+
+.button-primary {
+  background: var(--gold);
+  color: var(--white);
+  border: 1px solid var(--gold);
+}
+
+.button-primary:hover {
+  background: var(--gold-dark);
+}
+
+.button-secondary {
+  background: var(--white);
+  color: var(--gold-dark);
+  border: 1px solid var(--gold);
+}
+
+.button-secondary:hover {
+  background: var(--cream);
+}
+
+.button-whatsapp {
+  background: #287e4b;
+  color: var(--white);
+  border: 1px solid #287e4b;
+}
+
+.button-whatsapp:hover {
+  background: #20663d;
+}
+
+/* =====================================
+   LOCALISATION
+===================================== */
+
+.details-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.details-card {
+  max-width: 530px;
+  margin: 25px auto;
+  padding: 30px 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.detail-icon {
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.details-card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  color: var(--brown);
+  margin: 8px 0;
+}
+
+.details-card p {
+  color: var(--text);
+}
+
+.details-card .reference {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* =====================================
+   CONTACT
+===================================== */
+
+.contact-section {
+  background: var(--cream);
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  margin: 25px 0;
+}
+
+.contact-section > p:not(.eyebrow) {
+  margin-bottom: 22px;
+  color: var(--muted);
+}
+
+/* =====================================
+   PIED DE PAGE
+===================================== */
+
+footer {
+  background: var(--white);
+  text-align: center;
+  padding: 40px 20px;
+  margin: 35px -24px 0;
+  border-top: 1px solid var(--border);
+}
+
+footer > p:first-of-type {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 38px;
+  font-style: italic;
+  color: var(--brown);
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.footer-date {
+  color: var(--gold-dark);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.footer-message {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* =====================================
+   ADAPTATION TABLETTES
+===================================== */
+
+@media (max-width: 768px) {
+  .page {
+    max-width: 650px;
+    padding: 15px 18px 0;
+  }
+
+  .intro {
+    padding: 25px 10px;
+  }
+
+  .countdown-card {
+    padding: 32px 15px;
+  }
+
+  .time-unit {
+    min-width: 75px;
+  }
+
+  footer {
+    margin-left: -18px;
+    margin-right: -18px;
+  }
+}
+
+/* =====================================
+   ADAPTATION TÉLÉPHONES
+===================================== */
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .page {
+    padding: 8px 10px 0;
+  }
+
+  .intro {
+    padding: 25px 5px;
+  }
+
+  .intro h1 {
+    font-size: 46px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .intro-text {
+    font-size: 12px;
+  }
+
+  .poster-section,
+  .photo-section {
+    border-radius: 8px;
+    margin-bottom: 18px;
+  }
+
+  .countdown-card {
+    padding: 28px 10px;
+    margin: 20px 0;
+    border-radius: 12px;
+  }
+
+  .countdown-card h2 {
+    font-size: 24px;
+  }
+
+  .countdown {
+    gap: 7px;
+  }
+
+  .time-unit {
+    min-width: 65px;
+    padding: 13px 5px;
+    border-radius: 9px;
+  }
+
+  .time-unit strong {
+    font-size: 27px;
+  }
+
+  .time-unit span {
+    font-size: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .countdown-note {
+    font-size: 11px;
+  }
+
+  .rsvp-section {
+    padding: 32px 15px;
+    margin: 20px 0;
+  }
+
+  .rsvp-section h2,
+  .details-section h2,
+  .contact-section h2 {
+    font-size: 27px;
+  }
+
+  .button {
+    max-width: 100%;
+    font-size: 11px;
+    padding: 13px 12px;
+  }
+
+  .details-section {
+    padding: 30px 8px;
+  }
+
+  .details-card {
+    padding: 25px 12px;
+  }
+
+  .contact-section {
+    padding: 32px 13px;
+  }
+
+  footer {
+    margin-left: -10px;
+    margin-right: -10px;
+    padding: 32px 12px;
+  }
+
+  footer h2 {
+    font-size: 32px;
+  }
+}
+
+/* =====================================
+   PETITS ÉCRANS
+===================================== */
+
+@media (max-width: 340px) {
+  .intro h1 {
+    font-size: 38px;
+  }
+
+  .countdown {
+    gap: 5px;
+  }
+
+  .time-unit {
+    min-width: 58px;
+    padding: 11px 3px;
+  }
+
+  .time-unit strong {
+    font-size: 23px;
+  }
 }
